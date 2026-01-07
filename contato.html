@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia Convicta — Gentlemen's Club</title>
+  <meta name="description" content="Cortes clássicos e modernos, barba e cuidados masculinos. Agende online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer type="module" src="assets/js/app.js"></script>
+
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container row between center-y">
+    <a class="logo" href="index.html">
+      <img class="logo-mark" src="assets/img/logo-convicta.jpg" alt="Barbearia Convicta">
+      <span class="logo-text">
+        <span class="logo-name">Barbearia <b>Convicta</b></span>
+        <span class="logo-tag">Gentlemen&apos;s Club</span>
+      </span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="equipe.html">Equipe</a>
+      <a href="galeria.html">Galeria</a>
+      <a href="agendamento.html" class="btn btn-primary">Agendar</a>
+      <a href="contato.html">Contato</a>
+      <a href="faq.html">FAQ</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-controls="mainNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Contato</h1>
+  <p>Tem alguma dúvida? Fale com a gente.</p>
+  <form class="card contact-form" onsubmit="event.preventDefault(); document.getElementById('contato-ok').hidden=false;">
+    <div class="grid-2 gap">
+      <label><span>Nome</span><input required></label>
+      <label><span>E-mail</span><input type="email" required></label>
+    </div>
+    <label><span>Mensagem</span><textarea rows="5" required></textarea></label>
+    <button class="btn btn-primary">Enviar</button>
+    <p id="contato-ok" class="success" hidden>Mensagem enviada! Responderemos em breve.</p>
+  </form>
+</main>
+
+<footer class="footer">
+  <div class="container grid-3">
+    <section>
+      <h4>Sobre</h4>
+      <p>Barbearia Convicta — tradição e estilo. Cortes clássicos, modernos e barba com acabamento impecável.</p>
+    </section>
+    <section>
+      <h4>Contato</h4>
+      <ul class="list-plain">
+        <li><strong>Endereço:</strong> <span id="footer-endereco"></span></li>
+        <li><strong>WhatsApp:</strong> <a id="footer-whats" target="_blank" rel="noopener">Fale conosco</a></li>
+        <li><strong>E-mail:</strong> <a id="footer-email"></a></li>
+        <li><strong>Instagram:</strong> <a id="footer-ig" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+    <section>
+      <h4>Links</h4>
+      <ul class="list-plain">
+        <li><a href="politica.html">Política de Privacidade</a></li>
+        <li><a href="termos.html">Termos de Uso</a></li>
+        <li><a href="agendamento.html">Agendar agora</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="container small muted center">&copy; <span id="year"></span> Barbearia Convicta — Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
